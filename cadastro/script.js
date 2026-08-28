@@ -16,6 +16,7 @@ function montarHTML(){
             </div>
             <button type="submit">Cadastrar o EMAIL</button>
         </form>
+        
    </main>`)
 }
 montarHTML()

@@ -1,9 +1,9 @@
 console.log('login')
 function montarHTML(){
     const body = document.querySelector("body")
-    body.insertAdjacentHTML("beforeend", `
+    body.insertAdjacentHTML("afterbegin", `
         <main>
-    <form>
+         <form>
             <h1>Login</h1>
             <div>
                 <label for="email">E-mail</label>
@@ -14,8 +14,10 @@ function montarHTML(){
                 <input id="senha" type="password">
             </div>
             <button type="submit">entrar</button>
-        </form>
-   </main>`)
+         </form>
+          <a href="../cadastro">Fazer cadastro</a>
+        </main>
+        `)
 }
 montarHTML()
 
